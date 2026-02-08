@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- ===== Metadata ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Abrar Technical Center - Specialized technical training in programming, networks, web design, and information security">
+    <meta name="keywords"
+        content="technical training, programming, networks, web design, information security, training center">
+    <meta name="author" content="Abdulrahman Moawada">
+    <title>Abrar Technical Center - Your Gateway to Professionalism</title>
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+    <!-- ===== Tajawal Font from Google Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- ===== Font Awesome for Icons ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ===== Main CSS File ===== -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body style="text-align: left; direction: ltr;">
+
+    <!-- ===== Digital Clock ===== -->
+    <div class="digital-clock">
+        <div class="clock-time">
+            <i class="fas fa-clock"></i>
+            <span>00:00:00</span>
+        </div>
+        <div class="clock-date">
+            <i class="fas fa-calendar"></i>
+            <span>Date</span>
+        </div>
+    </div>
+
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <!-- Top Info Bar -->
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <div class="contact-item" title="Call Us">
+                        <i class="fas fa-phone"></i>
+                        <span>+967 777 777 777</span>
+                    </div>
+                    <div class="contact-item" title="Email Us">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@abrartech.edu.ye</span>
+                    </div>
+                    <div class="contact-item" title="Our Location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Yemen, Sana'a, Artel</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com/abrartech" target="_blank" class="facebook" title="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/abrartech" target="_blank" class="twitter" title="Twitter"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com/abrartech" target="_blank" class="instagram" title="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/967777777777" target="_blank" class="whatsapp" title="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"
+                        title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header Bar -->
+        <div class="main-header">
+            <!-- Logo and Site Title -->
+            <a href="index-en.html" class="logo-section"
+                style="text-decoration: none; color: inherit; cursor: pointer;">
+                <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo" class="logo">
+                <div class="site-title">
+                    <h1>Abrar Technical Center</h1>
+                    <p>Excellence in Technical Training</p>
+                </div>
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index-en.html" class="active">Home</a></li>
+                    <li><a href="about-en.html">About Us</a></li>
+                    <li><a href="services-en.html">Training Programs</a></li>
+                    <li><a href="contact-en.html">Contact Us</a></li>
+                    <li><a href="login-en.html">Login</a></li>
+                </ul>
+            </nav>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search here..." title="Search the site">
+                <button onclick="performSearch()" title="Search"><i class="fas fa-search"></i></button>
+            </div>
+
+            <!-- Language Toggle Button -->
+            <button class="language-toggle" onclick="toggleLanguage()" title="Translate to Arabic">
+                <i class="fas fa-language"></i>
+                <span>AR</span>
+            </button>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== Hero Video Section ===== -->
+    <section class="hero-video-section">
+        <div class="section-header">
+            <h2>Watch About Us</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="hero-video-container-full">
+            <video autoplay loop playsinline controls class="hero-video-full" id="heroVideo">
+                <source src="assets/videos/hero.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </section>
+
+    <!-- ===== Mega Highlight Section ===== -->
+    <section class="mega-highlight-section">
+        <div class="container">
+            <div class="mega-content">
+                <h1 class="mega-title">Abrar Technical Center</h1>
+                <p class="mega-subtitle">Your Gateway to Professional Technical Excellence</p>
+                <div class="mega-buttons">
+                    <a href="services-en.html" class="mega-btn primary">Explore Our Programs</a>
+                    <a href="contact-en.html" class="mega-btn secondary">Start Your Journey Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Slider ===== -->
+    <div class="slider-container">
+        <!-- Slide 1 -->
+        <div class="slide active">
+            <img src="assets/images/java-course.jpg" alt="Programming and Development" class="active">
+            <div class="slide-content">
+                <h2>Learn Modern Programming</h2>
+                <p>Advanced training programs in modern programming languages like Python, JavaScript, Java, and more
+                </p>
+                <a href="services-en.html" class="slide-btn">Explore Programs</a>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <img src="assets/images/networks-course.jpg" alt="Networks and Information Security">
+            <div class="slide-content">
+                <h2>Networks and Information Security</h2>
+                <p>Professional training in network management and data protection with certified certificates</p>
+                <a href="services-en.html" class="slide-btn">Learn More</a>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <img src="assets/images/web-design-course.jpg" alt="Web Design">
+            <div class="slide-content">
+                <h2>Web Design and Development</h2>
+                <p>Master website design using the latest technologies and tools</p>
+                <a href="services-en.html" class="slide-btn">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide">
+            <img src="assets/images/cybersecurity-hero.jpg" alt="Artificial Intelligence">
+            <div class="slide-content">
+                <h2>AI and Machine Learning</h2>
+                <p>Join the AI era and learn the latest Machine Learning techniques</p>
+                <a href="services-en.html" class="slide-btn">Register Now</a>
+            </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="slide">
+            <img src="assets/images/ai-hero.jpg" alt="App Development">
+            <div class="slide-content">
+                <h2>Mobile App Development</h2>
+                <p>Learn to build professional apps for iOS and Android</p>
+                <a href="services-en.html" class="slide-btn">Go Now</a>
+            </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="slide">
+            <img src="assets/images/data-science-course.jpg" alt="Data Science">
+            <div class="slide-content">
+                <h2>Data Science and Analysis</h2>
+                <p>Use data to make smart decisions with advanced Data Science programs</p>
+                <a href="services-en.html" class="slide-btn">Discover More</a>
+            </div>
+        </div>
+
+        <!-- Slider Navigation Controls -->
+        <div class="slider-controls">
+            <button onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+            <button onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+            <span class="dot active" onclick="goToSlide(0)"></span>
+            <span class="dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+            <span class="dot" onclick="goToSlide(3)"></span>
+            <span class="dot" onclick="goToSlide(4)"></span>
+            <span class="dot" onclick="goToSlide(5)"></span>
+        </div>
+    </div>
+
+    <!-- ===== Intro Video Section ===== -->
+    <section class="video-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get to Know Us Closely</h2>
+                <p>Watch an introductory video about our center and training programs</p>
+            </div>
+            <div class="video-container">
+                <video autoplay muted loop playsinline class="bg-video">
+                    <source src="assets/videos/background.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-overlay">
+                    <h3>We Believe in the Power of Technical Education</h3>
+                    <p>Join thousands of trainees who have developed their career paths with us</p>
+                    <a href="contact-en.html" class="video-btn">Start Your Journey Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== About the Center ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Welcome to Abrar Technical Center</h2>
+                <p>We offer you the best accredited technical training programs to put you on the path to professional
+                    success in the world of technology</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/programming-card.jpg" alt="Programming">
+                        <div class="card-icon">
+                            <img src="assets/images/python-icon.svg" alt="Python">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Programming Training</h3>
+                        <p>Learn the most in-demand programming languages like Python, JavaScript, Java, C++, and others
+                            with real practical projects.</p>
+                        <a href="services-en.html" class="card-btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/networking-card.jpg" alt="Networking">
+                        <div class="card-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Networking Training</h3>
+                        <p>Master network management and maintenance and get CCNA and CCNP certifications with practical
+                            training on the latest devices.</p>
+                        <a href="services-en.html" class="card-btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/web-card.jpg" alt="Web Design">
+                        <div class="card-icon">
+                            <img src="assets/images/html5-icon.svg" alt="HTML5">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Web Design</h3>
+                        <p>Master the art of designing and developing modern websites using HTML, CSS, JavaScript, and
+                            modern frameworks.</p>
+                        <a href="services-en.html" class="card-btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/security-course.jpg" alt="Information Security">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Information Security</h3>
+                        <p>Learn to protect systems and data from cyber attacks with CEH and CompTIA Security+
+                            certifications.</p>
+                        <a href="services-en.html" class="card-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== News and Activities ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest News and Events</h2>
+                <p>Follow the latest news and training events at our center</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop"
+                            alt="Workshop">
+                    </div>
+                    <div class="card-content">
+                        <h3>Workshop: Web App Development</h3>
+                        <p>Join us for an intensive workshop on modern web application development using React and
+                            Node.js</p>
+                        <a href="#" class="card-btn">Details</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop"
+                            alt="New Course">
+                    </div>
+                    <div class="card-content">
+                        <h3>AI Course Opening</h3>
+                        <p>We announce the start of registration for the AI and Machine Learning course with
+                            internationally certified trainers</p>
+                        <a href="#" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=400&fit=crop"
+                            alt="Graduation">
+                    </div>
+                    <div class="card-content">
+                        <h3>10th Batch Graduation Ceremony</h3>
+                        <p>Congratulations to the graduates of the 10th batch of programming and networking programs. We
+                            are proud of your achievements!</p>
+                        <a href="#" class="card-btn">See Photos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== YouTube Channel ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our YouTube Channel</h2>
+                <p>Follow our free lessons and trainers' tips on our channel</p>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div
+                    style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
+                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
+                        src="https://www.youtube.com/embed/RGOj5yH7evk" title="Abrar Technical Center YouTube Channel"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Location Map ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Location</h2>
+                <p>Visit us at our main center</p>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3848.330691502446!2d44.1950!3d15.2890!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603dbbf093e0643%3A0x6c429440615468!2sArtel%2C%20Sana'a%2C%20Yemen!5e0!3m2!1sen!2smo!4v1707331500000!5m2!1sen!2smo"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo and About -->
+                <div class="footer-section">
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                        <a href="index-en.html"
+                            style="text-decoration: none; display: flex; align-items: center; gap: 15px;">
+                            <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo"
+                                style="width: 60px; height: 60px; cursor: pointer;">
+                            <h3 style="margin: 0; color: white;">Abrar Technical Center</h3>
+                        </a>
+                    </div>
+                    <p>We are a specialized technical training center offering the best training programs in
+                        programming, networks, web design, and information security with accredited certificates.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index-en.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about-en.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services-en.html"><i class="fas fa-chevron-right"></i> Training Programs</a></li>
+                        <li><a href="contact-en.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        <li><a href="login-en.html"><i class="fas fa-chevron-right"></i> Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><a href="tel:+967777777777"><i class="fas fa-phone"></i> +967 777 777 777</a></li>
+                        <li><a href="mailto:info@abrartech.edu.ye"><i class="fas fa-envelope"></i>
+                                info@abrartech.edu.ye</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Yemen, Sana'a, Artel</li>
+                    </ul>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>© 2026 Abrar Technical Center. All Rights Reserved | Design & Development: <strong>Abdulrahman
+                        Moawada</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Backup Button ===== -->
+    <button class="backup-btn" onclick="createBackup()" title="Create Backup">
+        <i class="fas fa-download"></i>
+    </button>
+
+    <!-- ===== JavaScript Files ===== -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/language.js"></script>
+
+</body>
+
+</html>

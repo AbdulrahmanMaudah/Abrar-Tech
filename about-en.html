@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- ===== Metadata ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about Abrar Technical Center - Our vision, mission, values, and why we are the best choice for technical training">
+    <meta name="keywords" content="about us, vision, mission, values, training center">
+    <meta name="author" content="Abdulrahman Moawada">
+    <title>About Us - Abrar Technical Center</title>
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+    <!-- ===== Tajawal Font from Google Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- ===== Font Awesome for Icons ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ===== Main CSS File ===== -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body style="text-align: left; direction: ltr;">
+
+    <!-- ===== Digital Clock ===== -->
+    <div class="digital-clock">
+        <div class="clock-time">
+            <i class="fas fa-clock"></i>
+            <span>00:00:00</span>
+        </div>
+        <div class="clock-date">
+            <i class="fas fa-calendar"></i>
+            <span>Date</span>
+        </div>
+    </div>
+
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <!-- Top Info Bar -->
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <div class="contact-item" title="Call Us">
+                        <i class="fas fa-phone"></i>
+                        <span>+967 777 777 777</span>
+                    </div>
+                    <div class="contact-item" title="Email Us">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@abrartech.edu.ye</span>
+                    </div>
+                    <div class="contact-item" title="Our Location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Yemen, Sana'a, Artel</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com/abrartech" target="_blank" class="facebook" title="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/abrartech" target="_blank" class="twitter" title="Twitter"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com/abrartech" target="_blank" class="instagram" title="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/967777777777" target="_blank" class="whatsapp" title="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"
+                        title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header Bar -->
+        <div class="main-header">
+            <!-- Logo and Site Title -->
+            <a href="index-en.html" class="logo-section"
+                style="text-decoration: none; color: inherit; cursor: pointer;">
+                <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo" class="logo">
+                <div class="site-title">
+                    <h1>Abrar Technical Center</h1>
+                    <p>Excellence in Technical Training</p>
+                </div>
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index-en.html">Home</a></li>
+                    <li><a href="about-en.html" class="active">About Us</a></li>
+                    <li><a href="services-en.html">Training Programs</a></li>
+                    <li><a href="contact-en.html">Contact Us</a></li>
+                    <li><a href="login-en.html">Login</a></li>
+                </ul>
+            </nav>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search here..." title="Search the site">
+                <button onclick="performSearch()" title="Search"><i class="fas fa-search"></i></button>
+            </div>
+
+            <!-- Language Toggle Button -->
+            <button class="language-toggle" onclick="toggleLanguage()" title="Translate to Arabic">
+                <i class="fas fa-language"></i>
+                <span>AR</span>
+            </button>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+
+
+    <!-- ===== About Us Section ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Us</h2>
+                <p>A comprehensive overview of Abrar Technical Center and our journey in the world of technical training
+                </p>
+            </div>
+
+            <div
+                style="background: white; padding: 50px; border-radius: 12px; box-shadow: 0 5px 25px rgba(0,0,0,0.15); margin-bottom: 50px;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+                    <div>
+                        <h3 style="font-size: 32px; margin-bottom: 20px; color: #00b894;">Our Story</h3>
+                        <p style="font-size: 17px; line-height: 2; color: #636e72; margin-bottom: 20px;">
+                            Abrar Technical Center began its journey in 2015 with a clear vision: to be the first
+                            destination for those seeking excellence in technical training. Since then, we have trained
+                            more than 10,000 trainees in various technical fields.
+                        </p>
+                        <p style="font-size: 17px; line-height: 2; color: #636e72;">
+                            We are proud of our team of internationally certified instructors specialized in the latest
+                            technologies. We provide a training environment equipped with the latest devices and
+                            software to ensure you get an unparalleled learning experience.
+                        </p>
+                    </div>
+                    <div>
+                        <img src="assets/images/about-team.jpg" alt="Work Team"
+                            style="width: 100%; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="cards-grid" style="margin-bottom: 50px;">
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-users" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">+10,000</h3>
+                        <p>Successful Trainees</p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-certificate" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">+50</h3>
+                        <p>Training Programs</p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-chalkboard-teacher"
+                            style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">+25</h3>
+                        <p>Certified Trainers</p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-award" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">95%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Why Choose Us ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Us</h2>
+                <p>We provide you with compelling reasons to make Abrar Technical Center your first choice</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-star" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>Certified Trainers</h3>
+                        <p>A team of internationally certified trainers with extensive experience in their specialized
+                            technical fields.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-laptop-code" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>Latest Technologies</h3>
+                        <p>We use the latest devices, software, and technologies to ensure you get realistic practical
+                            training.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-hands-helping"
+                            style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>Continuous Support</h3>
+                        <p>We provide continuous technical support to trainees even after the course ends to ensure
+                            their professional success.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-briefcase" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>Job Opportunities</h3>
+                        <p>We help our graduates get job opportunities through a wide network of partner companies.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-certificate" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>Accredited Certificates</h3>
+                        <p>All our programs provide locally and internationally accredited certificates that enhance
+                            your CV.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-clock" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>Flexible Schedule</h3>
+                        <p>We offer morning, evening, and weekend courses to suit all times.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Vision, Mission, and Values ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="cards-grid">
+                <!-- Vision -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/vision.jpg" alt="Our Vision">
+                    </div>
+                    <div class="card-content">
+                        <i class="fas fa-eye" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>Our Vision</h3>
+                        <p>To be the leading regional center in the field of technical training, and contribute to
+                            building a generation of qualified professionals who lead digital transformation in the Arab
+                            world.</p>
+                    </div>
+                </div>
+
+                <!-- Mission -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/mission.jpg" alt="Our Mission">
+                    </div>
+                    <div class="card-content">
+                        <i class="fas fa-bullseye" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>Our Mission</h3>
+                        <p>We are committed to providing high-quality training programs that combine theoretical
+                            knowledge and practical application, to enable trainees to achieve their professional goals
+                            and contribute to technical development.</p>
+                    </div>
+                </div>
+
+                <!-- Values -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/values.jpg" alt="Our Values">
+                    </div>
+                    <div class="card-content">
+                        <i class="fas fa-gem" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>Our Values</h3>
+                        <ul style="text-align: left; padding-left: 20px; line-height: 2;">
+                            <li><strong>Innovation:</strong> Encouraging innovative thinking</li>
+                            <li><strong>Quality:</strong> Excellence in everything we offer</li>
+                            <li><strong>Integrity:</strong> Transparency and credibility</li>
+                            <li><strong>Excellence:</strong> Always striving for the best</li>
+                            <li><strong>Development:</strong> Continuous learning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Our Team ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Team</h2>
+                <p>Meet our specialized experts in technical training</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-1.jpg" alt="Instructor">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>Ahmed Al-Saeed</h3>
+                        <p style="color: #00b894; font-weight: 600; margin-bottom: 10px;">Lead Programming Instructor
+                        </p>
+                        <p>12 years of experience in software development and holds Microsoft Certified Professional
+                            certification</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-2.jpg" alt="Instructor">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>Fatima Al-Zahrani</h3>
+                        <p style="color: #0984e3; font-weight: 600; margin-bottom: 10px;">Web Design Instructor</p>
+                        <p>UI/UX expert and holds Adobe Certified Expert certification in design</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-3.jpg" alt="Instructor">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>Khaled Al-Otaibi</h3>
+                        <p style="color: #00b894; font-weight: 600; margin-bottom: 10px;">Networking Instructor</p>
+                        <p>15 years of experience and holds CCNA and CCNP from Cisco Systems</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-4.jpg" alt="Instructor">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>Noura Al-Qahtani</h3>
+                        <p style="color: #0984e3; font-weight: 600; margin-bottom: 10px;">Information Security
+                            Instructor</p>
+                        <p>Cybersecurity expert and holds CEH and CompTIA Security+ certifications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About -->
+                <div class="footer-section">
+                    <a href="index-en.html"
+                        style="text-decoration: none; display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                        <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo"
+                            style="width: 60px; height: 60px; cursor: pointer;">
+                        <h3 style="margin: 0; color: white;">Abrar Technical Center</h3>
+                    </a>
+                    <p>We are a specialized technical training center offering the best training programs in
+                        programming, networks, web design, and information security with accredited certificates.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index-en.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about-en.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services-en.html"><i class="fas fa-chevron-right"></i> Training Programs</a></li>
+                        <li><a href="contact-en.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        <li><a href="login-en.html"><i class="fas fa-chevron-right"></i> Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><a href="tel:+967777777777"><i class="fas fa-phone"></i> +967 777 777 777</a></li>
+                        <li><a href="mailto:info@abrartech.edu.ye"><i class="fas fa-envelope"></i>
+                                info@abrartech.edu.ye</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Yemen, Sana'a, Artel</li>
+                    </ul>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="https://facebook.com/abrartech" target="_blank" class="facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/abrartech" target="_blank" class="twitter"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/abrartech" target="_blank" class="instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/967777777777" target="_blank" class="whatsapp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>© 2026 Abrar Technical Center. All Rights Reserved | Design & Development: <strong>Abdulrahman
+                        Moawada</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Backup Button ===== -->
+    <button class="backup-btn" onclick="createBackup()" title="Create Backup">
+        <i class="fas fa-download"></i>
+    </button>
+
+    <!-- ===== JavaScript Files ===== -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/language.js"></script>
+
+</body>
+
+</html>

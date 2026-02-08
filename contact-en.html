@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- ===== Metadata ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Abrar Technical Center - Contact form, location map, and contact information">
+    <meta name="keywords" content="contact us, call us, map, location">
+    <meta name="author" content="Abdulrahman Moawada">
+    <title>Contact Us - Abrar Technical Center</title>
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+    <!-- ===== Tajawal Font from Google Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- ===== Font Awesome for Icons ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ===== Main CSS File ===== -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body style="text-align: left; direction: ltr;">
+
+    <!-- ===== Digital Clock ===== -->
+    <div class="digital-clock">
+        <div class="clock-time">
+            <i class="fas fa-clock"></i>
+            <span>00:00:00</span>
+        </div>
+        <div class="clock-date">
+            <i class="fas fa-calendar"></i>
+            <span>Date</span>
+        </div>
+    </div>
+
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <!-- Top Info Bar -->
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <div class="contact-item" title="Call Us">
+                        <i class="fas fa-phone"></i>
+                        <span>+967 777 777 777</span>
+                    </div>
+                    <div class="contact-item" title="Email Us">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@abrartech.edu.ye</span>
+                    </div>
+                    <div class="contact-item" title="Our Location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Yemen, Sana'a, Artel</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com/abrartech" target="_blank" class="facebook" title="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/abrartech" target="_blank" class="twitter" title="Twitter"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com/abrartech" target="_blank" class="instagram" title="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/967777777777" target="_blank" class="whatsapp" title="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"
+                        title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header Bar -->
+        <div class="main-header">
+            <!-- Logo and Site Title -->
+            <a href="index-en.html" class="logo-section"
+                style="text-decoration: none; color: inherit; cursor: pointer;">
+                <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo" class="logo">
+                <div class="site-title">
+                    <h1>Abrar Technical Center</h1>
+                    <p>Excellence in Technical Training</p>
+                </div>
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index-en.html">Home</a></li>
+                    <li><a href="about-en.html">About Us</a></li>
+                    <li><a href="services-en.html">Training Programs</a></li>
+                    <li><a href="contact-en.html" class="active">Contact Us</a></li>
+                    <li><a href="login-en.html">Login</a></li>
+                </ul>
+            </nav>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search here..." title="Search the site">
+                <button onclick="performSearch()" title="Search"><i class="fas fa-search"></i></button>
+            </div>
+
+            <!-- Language Toggle Button -->
+            <button class="language-toggle" onclick="toggleLanguage()" title="Translate to Arabic">
+                <i class="fas fa-language"></i>
+                <span>AR</span>
+            </button>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+
+
+    <!-- ===== Contact Section ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>We are here to answer all your inquiries and help you start your training journey</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 50px;">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="font-size: 28px; margin-bottom: 25px; color: #00b894;">Send Us a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name <span style="color: red;">*</span></label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address <span style="color: red;">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="example@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+967 XXX XXX XXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Message subject">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span style="color: red;">*</span></label>
+                            <textarea id="message" name="message" required
+                                placeholder="Write your message here..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane" style="margin-right: 8px;"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <div
+                        style="background: white; padding: 40px; border-radius: 12px; box-shadow: 0 5px 25px rgba(0,0,0,0.15); margin-bottom: 30px;">
+                        <h3 style="font-size: 28px; margin-bottom: 25px; color: #0984e3;">Contact Information</h3>
+
+                        <div style="margin-bottom: 25px; display: flex; align-items: start; gap: 15px;">
+                            <div
+                                style="width: 50px; height: 50px; background: linear-gradient(135deg, #0984e3 0%, #00b894 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-phone" style="font-size: 20px; color: white;"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 5px;">Phone</h4>
+                                <p style="color: #636e72; direction: ltr; text-align: left;">+967 777 777 777</p>
+                                <p style="color: #636e72; direction: ltr; text-align: left;">+967 1 234 567</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 25px; display: flex; align-items: start; gap: 15px;">
+                            <div
+                                style="width: 50px; height: 50px; background: linear-gradient(135deg, #00b894 0%, #55efc4 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-envelope" style="font-size: 20px; color: white;"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 5px;">Email</h4>
+                                <p style="color: #636e72;">info@abrartech.edu.ye</p>
+                                <p style="color: #636e72;">support@abrartech.edu.ye</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 25px; display: flex; align-items: start; gap: 15px;">
+                            <div
+                                style="width: 50px; height: 50px; background: linear-gradient(135deg, #0984e3 0%, #00b894 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-map-marker-alt" style="font-size: 20px; color: white;"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 5px;">Address</h4>
+                                <p style="color: #636e72; line-height: 1.8;">Zubairi Street, Safia
+                                    neighborhood<br>Sana'a, Artel<br>Republic of Yemen</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: start; gap: 15px;">
+                            <div
+                                style="width: 50px; height: 50px; background: linear-gradient(135deg, #00b894 0%, #55efc4 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-clock" style="font-size: 20px; color: white;"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 5px;">Working Hours</h4>
+                                <p style="color: #636e72;">Sunday - Thursday: 8:00 AM - 8:00 PM</p>
+                                <p style="color: #636e72;">Saturday: 9:00 AM - 5:00 PM</p>
+                                <p style="color: #636e72;">Friday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div
+                        style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 25px rgba(0,0,0,0.15);">
+                        <h3 style="font-size: 22px; margin-bottom: 20px; color: #00b894;">Follow Us On</h3>
+                        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                            <a href="https://facebook.com/abrartech" target="_blank" class="facebook"
+                                style="display: flex; align-items: center; gap: 10px; padding: 12px; background: #f8f9fa; border-radius: 8px; transition: all 0.3s; color: inherit;">
+                                <i class="fab fa-facebook-f" style="font-size: 20px; color: #1877f2;"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="https://twitter.com/abrartech" target="_blank" class="twitter"
+                                style="display: flex; align-items: center; gap: 10px; padding: 12px; background: #f8f9fa; border-radius: 8px; transition: all 0.3s; color: inherit;">
+                                <i class="fab fa-twitter" style="font-size: 20px; color: #1da1f2;"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="https://instagram.com/abrartech" target="_blank" class="instagram"
+                                style="display: flex; align-items: center; gap: 10px; padding: 12px; background: #f8f9fa; border-radius: 8px; transition: all 0.3s; color: inherit;">
+                                <i class="fab fa-instagram" style="font-size: 20px; color: #e4405f;"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://wa.me/967777777777" target="_blank" class="whatsapp"
+                                style="display: flex; align-items: center; gap: 10px; padding: 12px; background: #f8f9fa; border-radius: 8px; transition: all 0.3s; color: inherit;">
+                                <i class="fab fa-whatsapp" style="font-size: 20px; color: #25d366;"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"
+                                style="display: flex; align-items: center; gap: 10px; padding: 12px; background: #f8f9fa; border-radius: 8px; transition: all 0.3s; color: inherit;">
+                                <i class="fab fa-linkedin-in" style="font-size: 20px; color: #0077b5;"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://youtube.com/@abrartech" target="_blank" class="youtube"
+                                style="display: flex; align-items: center; gap: 10px; padding: 12px; background: #f8f9fa; border-radius: 8px; transition: all 0.3s; color: inherit;">
+                                <i class="fab fa-youtube" style="font-size: 20px; color: #ff0000;"></i>
+                                <span>YouTube</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="section-title" style="margin-top: 60px;">
+                <h2>Our Location on the Map</h2>
+                <p>Visit us at our main headquarters</p>
+                <!-- Map Container -->
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3848.330691502446!2d44.1950!3d15.2890!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603dbbf093e0643%3A0x6c429440615468!2sArtel%2C%20Sana'a%2C%20Yemen!5e0!3m2!1sen!2smo!4v1707331500000!5m2!1sen!2smo"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ Section ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions (FAQ)</h2>
+                <p>Answers to the most common questions</p>
+            </div>
+
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="card" style="margin-bottom: 20px;">
+                    <div class="card-content">
+                        <h3 style="color: #00b894; margin-bottom: 15px;">
+                            <i class="fas fa-question-circle" style="margin-right: 10px;"></i>
+                            How can I register for courses?
+                        </h3>
+                        <p>You can register by visiting us in person, contacting us by phone or email, or filling out
+                            the contact form above and we will contact you within 24 hours.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-bottom: 20px;">
+                    <div class="card-content">
+                        <h3 style="color: #0984e3; margin-bottom: 15px;">
+                            <i class="fas fa-question-circle" style="margin-right: 10px;"></i>
+                            Are the certificates accredited?
+                        </h3>
+                        <p>Yes, all our certificates are locally accredited by the Ministry of Education and
+                            internationally by global institutions such as Microsoft, Cisco, and CompTIA.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-bottom: 20px;">
+                    <div class="card-content">
+                        <h3 style="color: #00b894; margin-bottom: 15px;">
+                            <i class="fas fa-question-circle" style="margin-right: 10px;"></i>
+                            Do you offer remote courses?
+                        </h3>
+                        <p>Yes, we offer both in-person and online courses using the latest e-learning platforms, with
+                            the same quality as in-person training.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <h3 style="color: #0984e3; margin-bottom: 15px;">
+                            <i class="fas fa-question-circle" style="margin-right: 10px;"></i>
+                            What payment methods are available?
+                        </h3>
+                        <p>We accept cash, credit and debit cards, and bank transfer. We also offer flexible installment
+                            options for long courses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About -->
+                <div class="footer-section">
+                    <a href="index-en.html"
+                        style="text-decoration: none; display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                        <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo"
+                            style="width: 60px; height: 60px; cursor: pointer;">
+                        <h3 style="margin: 0; color: white;">Abrar Technical Center</h3>
+                    </a>
+                    <p>We are a specialized technical training center offering the best training programs in
+                        programming, networks, web design, and information security with accredited certificates.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index-en.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about-en.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services-en.html"><i class="fas fa-chevron-right"></i> Training Programs</a></li>
+                        <li><a href="contact-en.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        <li><a href="login-en.html"><i class="fas fa-chevron-right"></i> Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><a href="tel:+967777777777"><i class="fas fa-phone"></i> +967 777 777 777</a></li>
+                        <li><a href="mailto:info@abrartech.edu.ye"><i class="fas fa-envelope"></i>
+                                info@abrartech.edu.ye</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Yemen, Sana'a, Artel</li>
+                    </ul>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="https://facebook.com/abrartech" target="_blank" class="facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/abrartech" target="_blank" class="twitter"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/abrartech" target="_blank" class="instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/967777777777" target="_blank" class="whatsapp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>© 2026 Abrar Technical Center. All Rights Reserved | Design & Development: <strong>Abdulrahman
+                        Moawada</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Backup Button ===== -->
+    <button class="backup-btn" onclick="createBackup()" title="Create Backup">
+        <i class="fas fa-download"></i>
+    </button>
+
+    <!-- ===== JavaScript Files ===== -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/language.js"></script>
+
+</body>
+
+</html>

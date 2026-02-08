@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <!-- ===== بيانات وصفية ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="تعرف على مركز أبرار التقني - رؤيتنا، رسالتنا، قيمنا، ولماذا نحن الخيار الأفضل للتدريب التقني">
+    <meta name="keywords" content="من نحن، رؤية، رسالة، قيم، مركز تدريب">
+    <meta name="author" content="عبدالرحمن معوضه">
+    <title>من نحن - مركز أبرار التقني</title>
+
+    <!-- ===== الأيقونة المفضلة ===== -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+    <!-- ===== خط تاجوال من Google Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- ===== Font Awesome للأيقونات ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ===== ملف CSS الرئيسي ===== -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== الساعة الرقمية ===== -->
+    <div class="digital-clock">
+        <div class="clock-time">
+            <i class="fas fa-clock"></i>
+            <span>00:00:00</span>
+        </div>
+        <div class="clock-date">
+            <i class="fas fa-calendar"></i>
+            <span>التاريخ</span>
+        </div>
+    </div>
+
+    <!-- ===== رأس الصفحة (Header) ===== -->
+    <header class="header">
+        <!-- شريط المعلومات العلوي -->
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <div class="contact-item" title="اتصل بنا">
+                        <i class="fas fa-phone"></i>
+                        <span>+967 777 777 777</span>
+                    </div>
+                    <div class="contact-item" title="راسلنا">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@abrartech.edu.ye</span>
+                    </div>
+                    <div class="contact-item" title="موقعنا">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>اليمن، صنعاء، أرتل</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com/abrartech" target="_blank" class="facebook" title="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/abrartech" target="_blank" class="twitter" title="Twitter"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com/abrartech" target="_blank" class="instagram" title="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/967777777777" target="_blank" class="whatsapp" title="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"
+                        title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- الشريط الرئيسي -->
+        <div class="main-header">
+            <!-- الشعار واسم الموقع -->
+            <a href="index.html" class="logo-section" style="text-decoration: none; color: inherit; cursor: pointer;">
+                <img src="assets/images/logo.svg" alt="شعار مركز أبرار التقني" class="logo">
+                <div class="site-title">
+                    <h1>مركز أبرار التقني</h1>
+                    <p>التميز في التدريب التقني</p>
+                </div>
+            </a>
+
+            <!--القائمة الرئيسية -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html" class="active">من نحن</a></li>
+                    <li><a href="services.html">برامجنا التدريبية</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="login.html">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+
+            <!-- شريط البحث -->
+            <div class="search-bar">
+                <input type="text" placeholder="ابحث هنا..." title="ابحث في الموقع">
+                <button onclick="performSearch()" title="بحث"><i class="fas fa-search"></i></button>
+            </div>
+
+            <!-- زر تبديل اللغة -->
+            <button class="language-toggle" onclick="toggleLanguage()" title="ترجمة إلى الإنجليزية">
+                <i class="fas fa-language"></i>
+                <span>EN</span>
+            </button>
+
+            <!-- زر القائمة للهاتف -->
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+
+
+    <!-- ===== قسم من نحن ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>من نحن</h2>
+                <p>نبذة شاملة عن مركز أبرار التقني ورحلتنا في عالم التدريب التقني</p>
+            </div>
+
+            <div
+                style="background: white; padding: 50px; border-radius: 12px; box-shadow: 0 5px 25px rgba(0,0,0,0.15); margin-bottom: 50px;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+                    <div>
+                        <h3 style="font-size: 32px; margin-bottom: 20px; color: #00b894;">قصتنا</h3>
+                        <p style="font-size: 17px; line-height: 2; color: #636e72; margin-bottom: 20px;">
+                            بدأ مركز أبرار التقني رحلته في عام 2015 برؤية واضحة: أن نكون الوجهة الأولى للباحثين عن
+                            التميز في التدريب التقني. منذ ذلك الحين، قمنا بتدريب أكثر من 10,000 متدرب في مختلف المجالات
+                            التقنية.
+                        </p>
+                        <p style="font-size: 17px; line-height: 2; color: #636e72;">
+                            نفخر بفريقنا من المدربين المعتمدين دولياً والمتخصصين في أحدث التقنيات. نوفر بيئة تدريبية
+                            مجهزة بأحدث الأجهزة والبرامج لضمان حصولك على تجربة تعليمية لا مثيل لها.
+                        </p>
+                    </div>
+                    <div>
+                        <img src="assets/images/about-team.jpg" alt="فريق العمل"
+                            style="width: 100%; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
+                    </div>
+                </div>
+            </div>
+
+            <!-- الإحصائيات -->
+            <div class="cards-grid" style="margin-bottom: 50px;">
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-users" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">+10,000</h3>
+                        <p>متدرب ناجح</p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-certificate" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">+50</h3>
+                        <p>برنامج تدريبي</p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-chalkboard-teacher"
+                            style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">+25</h3>
+                        <p>مدرب معتمد</p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <i class="fas fa-award" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3 style="font-size: 36px; color: #0984e3; margin-bottom: 10px;">95%</h3>
+                        <p>معدل النجاح</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== لماذا تختارنا ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>لماذا تختارنا</h2>
+                <p>نقدم لك أسباباً مقنعة لتجعل مركز أبرار التقني خيارك الأول</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-star" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>مدربون معتمدون</h3>
+                        <p>فريق من المدربين المعتمدين دولياً ذوي الخبرة الواسعة في مجالاتهم التقنية المتخصصة.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-laptop-code" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>أحدث التقنيات</h3>
+                        <p>نستخدم أحدث الأجهزة والبرامج والتقنيات لضمان حصولك على تدريب عملي واقعي.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-hands-helping"
+                            style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>دعم مستمر</h3>
+                        <p>نوفر دعماً فنياً مستمراً للمتدربين حتى بعد انتهاء الدورة لضمان نجاحهم المهني.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-briefcase" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>فرص عمل</h3>
+                        <p>نساعد خريجينا في الحصول على فرص عمل من خلال شبكة واسعة من الشركات الشريكة.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-certificate" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>شهادات معتمدة</h3>
+                        <p>جميع برامجنا توفر شهادات معتمدة محلياً ودولياً تعزز سيرتك الذاتية.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <i class="fas fa-clock" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>مرونة في المواعيد</h3>
+                        <p>نقدم دورات صباحية ومسائية وعطلات نهاية الأسبوع لتناسب جميع الأوقات.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== رؤيتنا ورسالتنا وقيمنا ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="cards-grid">
+                <!-- رؤيتنا -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/vision.jpg" alt="رؤيتنا">
+                    </div>
+                    <div class="card-content">
+                        <i class="fas fa-eye" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>رؤيتنا</h3>
+                        <p>أن نكون المركز الرائد إقليمياً في مجال التدريب التقني، ونساهم في بناء جيل من المحترفين
+                            المؤهلين الذين يقودون التحول الرقمي في العالم العربي.</p>
+                    </div>
+                </div>
+
+                <!-- رسالتنا -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/mission.jpg" alt="رسالتنا">
+                    </div>
+                    <div class="card-content">
+                        <i class="fas fa-bullseye" style="font-size: 40px; color: #0984e3; margin-bottom: 15px;"></i>
+                        <h3>رسالتنا</h3>
+                        <p>نلتزم بتقديم برامج تدريبية عالية الجودة تجمع بين المعرفة النظرية والتطبيق العملي، لتمكين
+                            المتدربين من تحقيق أهدافهم المهنية والمساهمة في التنمية التقنية.</p>
+                    </div>
+                </div>
+
+                <!-- قيمنا -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/values.jpg" alt="قيمنا">
+                    </div>
+                    <div class="card-content">
+                        <i class="fas fa-gem" style="font-size: 40px; color: #00b894; margin-bottom: 15px;"></i>
+                        <h3>قيمنا</h3>
+                        <ul style="text-align: right; padding-right: 20px; line-height: 2;">
+                            <li><strong>الإبداع:</strong> نشجع التفكير المبتكر</li>
+                            <li><strong>الجودة:</strong> التميز في كل ما نقدمه</li>
+                            <li><strong>النزاهة:</strong> الشفافية والمصداقية</li>
+                            <li><strong>التميز:</strong> نسعى دائماً للأفضل</li>
+                            <li><strong>التطوير:</strong> التعلم المستمر</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== فريق العمل ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>فريق العمل</h2>
+                <p>تعرف على خبرائنا المتخصصين في التدريب التقني</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-1.jpg" alt="مدرب">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>أحمد السعيد</h3>
+                        <p style="color: #00b894; font-weight: 600; margin-bottom: 10px;">مدرب البرمجة الرئيسي</p>
+                        <p>خبرة 12 عاماً في تطوير البرمجيات وحاصل على شهادة Microsoft Certified Professional</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-2.jpg" alt="مدربة">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>فاطمة الزهراني</h3>
+                        <p style="color: #0984e3; font-weight: 600; margin-bottom: 10px;">مدربة تصميم المواقع</p>
+                        <p>خبيرة في UI/UX وحاصلة على شهادة Adobe Certified Expert في التصميم</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-3.jpg" alt="مدرب">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>خالد العتيبي</h3>
+                        <p style="color: #00b894; font-weight: 600; margin-bottom: 10px;">مدرب الشبكات</p>
+                        <p>15 عاماً من الخبرة وحاصل على CCNA و CCNP من Cisco Systems</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/team-4.jpg" alt="مدربة">
+                    </div>
+                    <div class="card-content" style="text-align: center;">
+                        <h3>نورة القحطاني</h3>
+                        <p style="color: #0984e3; font-weight: 600; margin-bottom: 10px;">مدربة أمن المعلومات</p>
+                        <p>خبيرة في الأمن السيبراني وحاصلة على CEH و CompTIA Security+</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== التذييل (Footer) ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- عن المركز -->
+                <div class="footer-section">
+                    <a href="index.html"
+                        style="text-decoration: none; display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                        <img src="assets/images/logo.svg" alt="شعار مركز أبرار التقني"
+                            style="width: 60px; height: 60px; cursor: pointer;">
+                        <h3 style="margin: 0; color: white;">مركز أبرار التقني</h3>
+                    </a>
+                    <p>نحن مركز تدريب تقني متخصص نقدم أفضل البرامج التدريبية في مجالات البرمجة، الشبكات، تصميم المواقع،
+                        وأمن المعلومات بشهادات معتمدة.</p>
+                </div>
+
+                <!-- روابط سريعة -->
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-left"></i> من نحن</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> برامجنا التدريبية</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-left"></i> تواصل معنا</a></li>
+                        <li><a href="login.html"><i class="fas fa-chevron-left"></i> تسجيل الدخول</a></li>
+                    </ul>
+                </div>
+
+                <!-- معلومات الاتصال -->
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><a href="tel:+967777777777"><i class="fas fa-phone"></i> +967 777 777 777</a></li>
+                        <li><a href="mailto:info@abrartech.edu.ye"><i class="fas fa-envelope"></i>
+                                info@abrartech.edu.ye</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> اليمن، صنعاء، أرتل</li>
+                    </ul>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="https://facebook.com/abrartech" target="_blank" class="facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/abrartech" target="_blank" class="twitter"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/abrartech" target="_blank" class="instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/967777777777" target="_blank" class="whatsapp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="footer-bottom">
+                <p>© 2026 مركز أبرار التقني. جميع الحقوق محفوظة | تصميم وتطوير: <strong>عبدالرحمن معوضه</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== زر النسخ الاحتياطي ===== -->
+    <button class="backup-btn" onclick="createBackup()" title="إنشاء نسخة احتياطية">
+        <i class="fas fa-download"></i>
+    </button>
+
+    <!-- ===== ملف JavaScript الرئيسي ===== -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/language.js"></script>
+
+</body>
+
+</html>

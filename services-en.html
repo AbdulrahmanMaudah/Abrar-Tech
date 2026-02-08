@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- ===== Metadata ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Our training programs in programming, networks, web design, information security, and more">
+    <meta name="keywords" content="training programs, courses, programming, networks, design, information security">
+    <meta name="author" content="Abdulrahman Moawada">
+    <title>Training Programs - Abrar Technical Center</title>
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+    <!-- ===== Tajawal Font from Google Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- ===== Font Awesome for Icons ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ===== Main CSS File ===== -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body style="text-align: left; direction: ltr;">
+
+    <!-- ===== Digital Clock ===== -->
+    <div class="digital-clock">
+        <div class="clock-time">
+            <i class="fas fa-clock"></i>
+            <span>00:00:00</span>
+        </div>
+        <div class="clock-date">
+            <i class="fas fa-calendar"></i>
+            <span>Date</span>
+        </div>
+    </div>
+
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <!-- Top Info Bar -->
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <div class="contact-item" title="Call Us">
+                        <i class="fas fa-phone"></i>
+                        <span>+967 777 777 777</span>
+                    </div>
+                    <div class="contact-item" title="Email Us">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@abrartech.edu.ye</span>
+                    </div>
+                    <div class="contact-item" title="Our Location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Yemen, Sana'a, Artel</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com/abrartech" target="_blank" class="facebook" title="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/abrartech" target="_blank" class="twitter" title="Twitter"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com/abrartech" target="_blank" class="instagram" title="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/967777777777" target="_blank" class="whatsapp" title="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"
+                        title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header Bar -->
+        <div class="main-header">
+            <!-- Logo and Site Title -->
+            <a href="index-en.html" class="logo-section"
+                style="text-decoration: none; color: inherit; cursor: pointer;">
+                <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo" class="logo">
+                <div class="site-title">
+                    <h1>Abrar Technical Center</h1>
+                    <p>Excellence in Technical Training</p>
+                </div>
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index-en.html">Home</a></li>
+                    <li><a href="about-en.html">About Us</a></li>
+                    <li><a href="services-en.html" class="active">Training Programs</a></li>
+                    <li><a href="contact-en.html">Contact Us</a></li>
+                    <li><a href="login-en.html">Login</a></li>
+                </ul>
+            </nav>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search here..." title="Search the site">
+                <button onclick="performSearch()" title="Search"><i class="fas fa-search"></i></button>
+            </div>
+
+            <!-- Language Toggle Button -->
+            <button class="language-toggle" onclick="toggleLanguage()" title="Translate to Arabic">
+                <i class="fas fa-language"></i>
+                <span>AR</span>
+            </button>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+
+
+    <!-- ===== Training Programs ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Specialized Training Programs</h2>
+                <p>Choose the right program for you and start your journey towards technical professionalism</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Program 1: Python -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/python-course.jpg" alt="Python Programming">
+                        <div class="card-icon">
+                            <img src="assets/images/python-icon.svg" alt="Python">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Software Development with Python</h3>
+                        <p>Learn programming from scratch to mastery using Python, the most popular language in the
+                            world of programming and AI.</p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Beginner - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 2: JavaScript -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/js-course.jpg" alt="Web Development">
+                        <div class="card-icon">
+                            <img src="assets/images/js-icon.svg" alt="JavaScript">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Web App Development - JavaScript</h3>
+                        <p>Master interactive web application development using JavaScript and modern frameworks like
+                            React and Node.js.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 4 Months | Level:
+                            Intermediate - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 3: Java -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/java-course.jpg" alt="Java Programming">
+                        <div class="card-icon">
+                            <img src="assets/images/java-icon.svg" alt="Java">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Object-Oriented Programming - Java</h3>
+                        <p>Learn the basics and concepts of object-oriented programming and corporate application
+                            development using Java.</p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Beginner - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 4: Networking - CCNA -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/networks-course.jpg" alt="Networking">
+                        <div class="card-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>CCNA Certification - Cisco</h3>
+                        <p>A comprehensive training program for obtaining the CCNA certification from Cisco in network
+                            management and configuration.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 4 Months | Level:
+                            Intermediate</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 5: Frontend -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/web-design-course.jpg" alt="Web Design">
+                        <div class="card-icon">
+                            <img src="assets/images/html5-icon.svg" alt="HTML5">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Frontend Interface Design & Development</h3>
+                        <p>Learn HTML5, CSS3, and JavaScript to create attractive and responsive website interfaces for
+                            all devices.</p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Beginner - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 6: UI/UX Design -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/graphic-design-course.jpg" alt="UI/UX Design">
+                        <div class="card-icon">
+                            <img src="assets/images/figma-icon.svg" alt="Figma">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>UI/UX User Experience Design</h3>
+                        <p>Master user interface design and user experience using Figma, Adobe XD, and global best
+                            practices.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 2 Months | Level:
+                            Beginner - Intermediate</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 7: Cyber Security - CEH -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/security-course.jpg" alt="Cyber Security">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Ethical Hacker - CEH</h3>
+                        <p>Learn how to protect systems from cyber attacks and get the internationally accredited CEH
+                            certificate.</p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 4 Months | Level:
+                            Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 8: AI -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/ai-course.jpg" alt="Artificial Intelligence">
+                        <div class="card-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>AI and Machine Learning</h3>
+                        <p>Dive into the world of AI and learn to build machine learning models using Python and
+                            TensorFlow.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 5 Months | Level:
+                            Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 9: Mobile App Development -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/mobile-app-course.jpg" alt="Mobile Apps">
+                        <div class="card-icon">
+                            <img src="assets/images/flutter-icon.svg" alt="Flutter">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Mobile Application Development</h3>
+                        <p>Learn to build professional applications for iOS and Android using Flutter or React Native.
+                        </p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 4 Months | Level:
+                            Intermediate - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 10: Data Science -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/data-science-course.jpg" alt="Data Science">
+                        <div class="card-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Data Science and Analysis</h3>
+                        <p>Use data to make smart decisions, learn Python, SQL, Tableau, and advanced analysis
+                            techniques.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 4 Months | Level:
+                            Intermediate - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 11: DevOps -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/devops-course.jpg" alt="DevOps">
+                        <div class="card-icon">
+                            <img src="assets/images/docker-icon.svg" alt="Docker">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DevOps Engineering</h3>
+                        <p>Learn DevOps tools and practices like Docker, Kubernetes, and CI/CD to speed up development
+                            and deployment.</p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 12: Databases -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/db-course.jpg" alt="Databases">
+                        <div class="card-icon">
+                            <img src="assets/images/mysql-icon.svg" alt="MySQL">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Database Management</h3>
+                        <p>Master database management using MySQL, PostgreSQL, and MongoDB to efficiently manage and
+                            organize data.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 2 Months | Level:
+                            Intermediate</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 13: Cloud Computing -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/cloud-course.jpg" alt="Cloud Computing">
+                        <div class="card-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cloud Computing AWS/Azure</h3>
+                        <p>Learn to work with cloud computing and get the AWS Certified Solutions Architect certificate.
+                        </p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 4 Months | Level:
+                            Intermediate - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 14: Blockchain -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/blockchain-course.jpg" alt="Blockchain">
+                        <div class="card-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Blockchain Technology Development</h3>
+                        <p>Enter the world of blockchain and learn to build smart contracts and decentralized
+                            applications.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 15: IoT -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/iot-course.jpg" alt="IoT">
+                        <div class="card-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Internet of Things IoT</h3>
+                        <p>Learn to build and program connected smart devices using Arduino and Raspberry Pi.</p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Intermediate</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 16: Digital Marketing -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/marketing-course.jpg" alt="Digital Marketing">
+                        <div class="card-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Digital Marketing & Social Media</h3>
+                        <p>Master online marketing, SEO, and social media platform management.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 2 Months | Level:
+                            Beginner - Intermediate</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 17: Graphic Design -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/graphic-course.jpg" alt="Graphic Design">
+                        <div class="card-icon">
+                            <img src="assets/images/photoshop-icon.svg" alt="Photoshop">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Professional Graphic Design</h3>
+                        <p>Learn Adobe Photoshop, Illustrator, and InDesign to create innovative professional designs.
+                        </p>
+                        <p style="color: #00b894; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Beginner - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+
+                <!-- Program 18: Video Editing -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/images/video-course.jpg" alt="Video Editing">
+                        <div class="card-icon">
+                            <img src="assets/images/premiere-icon.svg" alt="Premiere">
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Video Editing and Motion Graphics</h3>
+                        <p>Master editing using Adobe Premiere Pro, After Effects, and Final Cut Pro.</p>
+                        <p style="color: #0984e3; font-weight: 600; margin: 15px 0;">Duration: 3 Months | Level:
+                            Beginner - Advanced</p>
+                        <a href="contact-en.html" class="card-btn">Register Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Program Benefits ===== -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>What You Get in Our Programs</h2>
+                <p>Exclusive benefits that ensure you get the best training experience</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-content" style="text-align: center;">
+                        <i class="fas fa-book-open" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3>Modern Curricula</h3>
+                        <p>Constantly updated curricula to keep pace with the latest technical developments in the
+                            global market</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content" style="text-align: center;">
+                        <i class="fas fa-project-diagram"
+                            style="font-size: 50px; color: #0984e3; margin-bottom: 20px;"></i>
+                        <h3>Practical Projects</h3>
+                        <p>Practical application on real projects to build a strong portfolio that enhances your job
+                            opportunities</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content" style="text-align: center;">
+                        <i class="fas fa-users-cog" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3>Small Groups</h3>
+                        <p>Small training groups to ensure personal attention and better interaction with the instructor
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content" style="text-align: center;">
+                        <i class="fas fa-graduation-cap"
+                            style="font-size: 50px; color: #0984e3; margin-bottom: 20px;"></i>
+                        <h3>Accredited Certificates</h3>
+                        <p>Locally and internationally accredited certificates recognized by the best companies in the
+                            region</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content" style="text-align: center;">
+                        <i class="fas fa-headset" style="font-size: 50px; color: #00b894; margin-bottom: 20px;"></i>
+                        <h3>Continuous Support</h3>
+                        <p>Ongoing technical support even after the course ends to help you solve any technical
+                            challenges</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content" style="text-align: center;">
+                        <i class="fas fa-handshake" style="font-size: 50px; color: #0984e3; margin-bottom: 20px;"></i>
+                        <h3>Employment & Mentoring</h3>
+                        <p>Assistance in employment and career mentoring through a wide network of partner companies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About -->
+                <div class="footer-section">
+                    <a href="index-en.html"
+                        style="text-decoration: none; display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                        <img src="assets/images/logo.svg" alt="Abrar Technical Center Logo"
+                            style="width: 60px; height: 60px; cursor: pointer;">
+                        <h3 style="margin: 0; color: white;">Abrar Technical Center</h3>
+                    </a>
+                    <p>We are a specialized technical training center offering the best training programs in
+                        programming, networks, web design, and information security with accredited certificates.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index-en.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about-en.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services-en.html"><i class="fas fa-chevron-right"></i> Training Programs</a></li>
+                        <li><a href="contact-en.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        <li><a href="login-en.html"><i class="fas fa-chevron-right"></i> Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><a href="tel:+967777777777"><i class="fas fa-phone"></i> +967 777 777 777</a></li>
+                        <li><a href="mailto:info@abrartech.edu.ye"><i class="fas fa-envelope"></i>
+                                info@abrartech.edu.ye</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Yemen, Sana'a, Artel</li>
+                    </ul>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="https://facebook.com/abrartech" target="_blank" class="facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/abrartech" target="_blank" class="twitter"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/abrartech" target="_blank" class="instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/967777777777" target="_blank" class="whatsapp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://linkedin.com/company/abrartech" target="_blank" class="linkedin"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>© 2026 Abrar Technical Center. All Rights Reserved | Design & Development: <strong>Abdulrahman
+                        Moawada</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Backup Button ===== -->
+    <button class="backup-btn" onclick="createBackup()" title="Create Backup">
+        <i class="fas fa-download"></i>
+    </button>
+
+    <!-- ===== JavaScript Files ===== -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/language.js"></script>
+
+</body>
+
+</html>
